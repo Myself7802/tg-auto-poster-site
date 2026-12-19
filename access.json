@@ -1,30 +1,30 @@
 {
  "payload": {
   "version": 1,
-  "generated_at": "2026-12-18T05:45:27+00:00",
+  "generated_at": "2026-12-19T05:36:18+00:00",
   "timezone": "Asia/Kolkata",
-  "salt": "ad5f6e3304d8c0be192f7455d199f594",
+  "salt": "2cb21f23b46f00c87a38096527ddef5d",
   "iterations": 200000,
   "support": "WhatsApp +91 96629 83301",
   "message": "",
   "min_version": "1.0.1",
   "users": {
-   "6a35bc101e01309543ece3dd90d43f6f21370b930d81076b60f5a284319a248a": {
+   "97af3470c3293bd2f75bcc827b49b4a4ea5276b230d9da1fc76cc8b5a42ed82f": {
     "status": "active",
     "until": "2027-10-11",
     "plan": "Pro"
    },
-   "e1df382784eb6e7550e89d204c62e91553c8beda8f29e7d7f77754fa56ecb10b": {
+   "362d54486b44b1e6de0fdb156641127be4a673aeafc7d20668c60f8bfbdc3511": {
     "status": "active",
     "until": "2027-10-15",
     "plan": "Pro"
    },
-   "31660330c2f85610304971c8d5a26479c26c9e0295c6bd68071125e247388c54": {
+   "db64d2e678fb4cd2a7c54cef9176661896e16a3b4c528838a01ab5872cd5c5d3": {
     "status": "active",
     "until": "2026-11-15",
     "plan": "Pro"
    }
   }
  },
- "signature": "Z9pq9nRnZ7bOIrYH+Qlbu28oSqHRDaB+XqP5xP5MiEBsGgBK3kksLE0WckckZ48iMAw/x0EcW/mKYns4jXAlCg=="
+ "signature": "hAwaqR4iwdC2hvc2TyzjJqapSDevIs9nWsA7EMQLCZ1FGGnwuClu0xIHcx0PjFmm/Cprt11Afsl/1FfdIfvSBA=="
 }
